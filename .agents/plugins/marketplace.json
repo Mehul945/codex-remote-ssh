@@ -1,0 +1,10 @@
+{
+  "name": "local-remote-ssh",
+  "interface": { "displayName": "Local Remote SSH" },
+  "plugins": [{
+    "name": "remote-ssh",
+    "source": { "source": "local", "path": "./plugins/remote-ssh" },
+    "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+    "category": "Developer Tools"
+  }]
+}
